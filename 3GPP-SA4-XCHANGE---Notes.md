@@ -21,7 +21,7 @@ Contributions: https://www.5g-mag.com/repositories
   * The Media Session Handler, which runs as a shared Android background service, is driven by a basic implementation of the M6 Media Session Handling client API. It can retrieve its configuration for a specific Provisioning Session from the 5GMSd AF using the M5d Service Access Information API.
   Single index.json file that only contains provisioningSessionIDs, mediaPlayerEntry and M5 URL
 
-### Client-side workflow
+#### Client-side workflow
 1. Once the app starts, the mediaPlayerEntries are populated to the selection dropdown
 2. An entry in the dropdown is selected
 3. The MediaStreamHandler sends an IPC message to the Media Session Handler Background Service updating the lookup table (mapping between provisioningSessionIDs and mediaPlayerEntries)
