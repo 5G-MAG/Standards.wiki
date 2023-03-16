@@ -44,3 +44,11 @@ Contributions: https://www.5g-mag.com/repositories
 
 ## Issues to be covered today
 See [Kanban board](https://github.com/5G-MAG/Standards/projects/2).
+
+## Next meeting
+
+Thursday, 4th May and Thursday, 11th May fall approximately halfway between SA4#123-e and SA4#124.
+
+Richard is away on 4th May, so **11th May** is preferred.
+
+Date to be confirmed at SA4#123-e.
