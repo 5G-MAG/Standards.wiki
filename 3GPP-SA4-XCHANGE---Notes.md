@@ -19,7 +19,17 @@ Contributions: https://www.5g-mag.com/repositories
   * Server Certificates and Content Hosting Configurations can be configured by the 5GMSd AF in the 5GMSd AS via a simple prototype implementation of an M3d Configuration API, complemented by a test client.
 * There are also basic reference implementations of the **Media Player** and **Media Session Handler** for Android.
   * The Media Session Handler, which runs as a shared Android background service, is driven by a basic implementation of the M6 Media Session Handling client API. It can retrieve its configuration for a specific Provisioning Session from the 5GMSd AF using the M5d Service Access Information API.
-  * The Media Player is integrated into a simple 5GMSd-Aware Application. Playback is provided by an embedded Exoplayer instance.
+  Single index.json file that only contains provisioningSessionIDs, mediaPlayerEntry and M5 URL
+
+### Client-side workflow
+1. Once the app starts, the mediaPlayerEntries are populated to the selection dropdown
+2. An entry in the dropdown is selected
+3. The MediaStreamHandler sends an IPC message to the Media Session Handler Background Service updating the lookup table (mapping between provisioningSessionIDs and mediaPlayerEntries)
+4. A stream is selected and the mediaPlayerEntry is send via IPC to the MediaSessionHandler
+5. The Media Session Handler Background Service contacts the AF (or a mocked REST server) using the route syntax defined in 26.512 11.2.2: {apiRoot}/3gpp-m5/{apiVersion}/service-access-information/ adding the {provisioningSessionId}. provisioningSessionId derived via lookup table.
+6. Once it has received the Service Access Information it sends back an IPC message to the Media Stream Handler with the mediaPlayerEntry
+7. The Media Stream Handler plays the MPD defined in mediaPlayerEntry using M7 interface and Exoplayer.
+8. Media Stream Handler collects metrics. Metric reporting endpoint to be defined.
 
 ### What we intend to do next
 * Continue engaging with standards experts in driving specs beyond the writing work.
