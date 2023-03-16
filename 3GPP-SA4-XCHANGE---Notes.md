@@ -14,7 +14,7 @@ Contributions: https://www.5g-mag.com/repositories
 
 * Implemented a **Minimum Viable Product** for **5G Media Streaming** based on **downlink Content Hosting**.
   * Recently expanded this to include **5GMS AF provisioning** at reference point M1d and **5GMS AS configuration** at M3d.
-* Basic Rel-17 reference implementations of the 5GMSd AF and 5GMSd AS that support the key features of **Content Hosting for downlink media streaming**.
+* Basic Rel-17 reference implementations of the **5GMSd Application Function** and **5GMSd Application Server** that support the key features of **Content Hosting for downlink media streaming**.
   * Provisioning Sessions, Server Certificates and Content Hosting Configurations can be provisioned in the 5GMSd AF via an implementation of the M1d Provisioning API, complemented by a test client.
   * Server Certificates and Content Hosting Configurations can be configured by the 5GMSd AF in the 5GMSd AS via a simple prototype implementation of an M3d Configuration API, complemented by a test client.
 * There are also basic reference implementations of the **Media Player** and **Media Session Handler** for Android.
