@@ -1,18 +1,17 @@
 # 11/05/2023 - 3GPP SA4 XCHANGE
 ## Agenda
-1. Quick update on 5G-MAG Reference Tools
-* Progress implementing the 5G Media Streaming specifications.
-* Early plans to implement 5MBS, including MBS User Services.
-2. Quick summary of progress on issues at SA4#123-e
-* One maintenance CR to TS 26.512 agreed.
-* Two maintenance CRs to TS 26.517 endorsed.
-3. Look ahead to issues for consideration at SA4#124 Berlin
-* Noted CR0001 to TS 26.517 to be resubmitted with XML-based User Service Announcement expunged and replacement figure reinstated.
-* One new maintenance CR to TS 26.512 on M5 server endpoint addresses advertised in Service Access Information.
-* I have already uploaded a new contribution for this: [S4aI230092](https://urldefense.com/v3/__https:/www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230092.zip__;!!HOHtwYw!BPJEAeyXKOnOkBio72lvgS5hZs1b7R-f1gsZS6f0-EvL_l091IWSBn8IBrKs-qmS_UGDkM7ii8ocdwXdmUAUIsE0N4O20qqpZA$) after discussion with Gunnar on the Github issue.
-4. Presentation and possible adoption of new issues for submission to SA4#125 Gothenburg
-* A couple of new Rel-18 issues targeting TS 26.512.
-
+* Quick update on 5G-MAG Reference Tools
+  * Progress implementing the 5G Media Streaming specifications.
+  * Early plans to implement 5MBS, including MBS User Services.
+* Quick summary of progress on issues at SA4#123-e
+  * One maintenance CR to TS 26.512 agreed.
+  * Two maintenance CRs to TS 26.517 endorsed.
+* Look ahead to issues for consideration at SA4#124 Berlin
+  * Noted CR0001 to TS 26.517 to be resubmitted with XML-based User Service Announcement expunged and replacement figure reinstated.
+  * One new maintenance CR to TS 26.512 on M5 server endpoint addresses advertised in Service Access Information.
+* Presentation and possible adoption of new issues for submission to SA4#125 Gothenburg
+  * A couple of new Rel-18 issues targeting TS 26.512.
+***
 # 16/03/2023 - 3GPP SA4 XCHANGE
 ## Background information
 ### What 5G-MAG does
