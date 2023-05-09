@@ -11,6 +11,10 @@
   * One new maintenance CR to TS 26.512 on M5 server endpoint addresses advertised in Service Access Information.
 * Presentation and possible adoption of new issues for submission to SA4#125 Gothenburg
   * A couple of new Rel-18 issues targeting TS 26.512.
+## Issues to be covered at the session
+See [Kanban board](https://github.com/5G-MAG/Standards/projects/2).
+## Next meeting
+TBD
 ***
 # 16/03/2023 - 3GPP SA4 XCHANGE
 ## Background information
@@ -56,7 +60,7 @@ Contributions: https://www.5g-mag.com/repositories
   * 5G-MAG is aware that both SA4#123-e and SA4#124 Berlin feed into SA#100 Taipei, so the next opportunity to see agreed changes after Easter will be in late June.
 * 5G-MAG intends to participate in the upcoming **3GPP Rel-19 Workshops** in our role as Market Representation Partner of 3GPP. We would like to understand the plans for SA4 on such workshops (schedule, thoughts, …)
 
-## Issues to be covered today
+## Issues to be covered at the session
 See [Kanban board](https://github.com/5G-MAG/Standards/projects/2).
 
 ## Next meeting
