@@ -23,4 +23,4 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 * Xn (38.420,38.423)
 * NG (38.410,38.413): NG-c = N2 (AMF); NG-u = N3 (UPF)
 * F1 (38.470,38.473): F1-c (PDCP-c to RLC); F1-u (PDCP-u to RLC)
-* E1 (38.460,38.463): CU-CP (RRC + PDCP-c) to CU-UP (SDAP + PDCP-U)
+* E1 (38.460,38.463): CU-CP (RRC + PDCP-c) to CU-UP (SDAP + PDCP-u)
