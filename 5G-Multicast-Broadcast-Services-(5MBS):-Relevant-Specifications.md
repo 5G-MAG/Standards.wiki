@@ -1,7 +1,8 @@
 This is a list of specifications in the scope of 5G Multicast-Broadcast Services.
 
 ## Main specifications
-- ...
+![image](https://github.com/5G-MAG/Standards/assets/87380947/dc619ba5-afce-4004-be3c-3cd1a89fe0d7)
+
 ## MBS Broadcast
 
 ### Control aspects (PSS/SSS - PBCH(MIB) - PDCCH - PDSCH(SIB20/SIB21/MCCH)):
