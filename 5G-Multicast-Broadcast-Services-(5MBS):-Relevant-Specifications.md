@@ -11,7 +11,11 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 
 * PDCCH:
 
-* PDSCH(SIB20/SIB21/MCCH):
+* PDSCH (SIB20/SIB21/MCCH):
+  * SIB20
+  * SIB21
+  * MCCH
+* PDSCH (MTCH)
 
 ### Control aspects (PSS/SSS/PBCH(MIB) - PDCCH - PDSCH(SIB20/SIB21/MCCH)):
 * RRC (38.331)
