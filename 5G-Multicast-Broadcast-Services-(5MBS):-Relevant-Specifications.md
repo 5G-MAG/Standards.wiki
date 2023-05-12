@@ -4,7 +4,7 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 - ...
 ## MBS Broadcast
 
-### Control aspects (PSS/SSS - PBCH(MIB) - PDCCH - PDSCH(SIB20/SIB21/MCCH)) :
+### Control aspects (PSS/SSS - PBCH(MIB) - PDCCH - PDSCH(SIB20/SIB21/MCCH)):
 * RRC (38.331)
 * PDCP (38.323)
 * RLC (38.322)
