@@ -58,14 +58,14 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
     * configure the physical layer in accordance with the mbs-SessionInfoList, searchSpaceMTCH, and pdsch-ConfigMTCH, applicable for the broadcast MRB;
     * receive DL-SCH on the cell where the MBSBroadcastConfiguration message was received for the established broadcast MRB using g-RNTI and mtch-SchedulingInfo (if included) in this message for this MBS broadcast service;
     * if an SDAP entity with the received mbs-SessionId does not exist:
-      * establish an SDAP entity as specified in **3GPP TS 37.324 clause 5.1.1**.
+      * establish an SDAP entity as specified in **[3GPP TS 37.324](https://www.3gpp.org/DynaReport/37324.htm) clause 5.1.1**.
       * indicate the establishment of the user plane resources for the mbs-SessionId to upper layers.
 
 * Broadcast MRB release in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 5.9.3.4**
   * Upon broadcast MRB release for MBS broadcast service, the UE shall:
     * release the PDCP entity, RLC entity as well as the related MAC and physical layer configuration;
     * if the SDAP entity associated with the corresponding mbs-SessionId has no associated MRB:
-      * release the SDAP entity, as specified in **3GPP TS 37.324 clause 5.1.2**;
+      * release the SDAP entity, as specified in **[3GPP TS 37.324](https://www.3gpp.org/DynaReport/37324.htm) clause 5.1.2**;
       * indicate the release of the user plane resources for the mbs-SessionId to upper layers.
 
 ## PDCP: MBS Broadcast
