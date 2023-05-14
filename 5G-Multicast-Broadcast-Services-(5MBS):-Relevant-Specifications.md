@@ -78,3 +78,8 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 * Procedures in **TS 38.322**
   * UM RLC entity (**TS 38.322 Clause 4.2.1.2**
   * Variables, constants, and timers in **TS 38.322 Clause 7**
+
+## MAC: MBS Broadcast
+* MCCH within DL-SCH in **TS 38.321 Clause 5.3**
+* Value of LCID for MBS broadcast on DL-SCH in **TS 38.321 Table 6.2.1-1c**
+* RNTI values MCCH-RNTI = FFFD in **TS 38.321 Table 7.1-1**
