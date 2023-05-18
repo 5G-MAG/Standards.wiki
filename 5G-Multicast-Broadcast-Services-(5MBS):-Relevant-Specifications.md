@@ -14,27 +14,36 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
   * MCCH
 * PDSCH (MTCH)
 
-### Control aspects (PSS/SSS/PBCH(MIB) - PDCCH - PDSCH(SIB20/SIB21/MCCH)):
+## Control plane protocols related to (PSS/SSS/PBCH(MIB), PDCCH, PDSCH(SIB20/SIB21/MCCH)):
 * RRC (38.331)
 * PDCP (38.323)
 * RLC (38.322)
 * MAC (38.321)
 * PHY (38.211, 38.212, 38.213, 38.214)
 
-### Data aspects (PDSCH (MTCH)):
+## User plane protocols related to (PDSCH (MTCH)):
 * SDAP (37.324)
 * PDCP (38.323)
 * RLC (38.322)
 * MAC (38.321)
 * PHY (38.211, 38.212, 38.213, 38.214)
 
-### Interfaces
+## Interfaces
 * Xn (38.420,38.423): Connect two gNBs
 * NG (38.410,38.413): NG-c = N2 (AMF); NG-u = N3 (UPF)
 * F1 (38.470,38.473): F1-c (PDCP-c to RLC); F1-u (PDCP-u to RLC)
 * E1 (38.460,38.463): CU-CP (RRC + PDCP-c) to CU-UP (SDAP + PDCP-u)
 
 # Profiling: Control Plane
+## Summary of the procedures to acquire MTCH:
+  1. Obtain MIB
+  2. Obtain SIB1 (points to SIB20 in SIBTypeInfo)
+  3. SIB20 contains configuration of MCCH
+  4. Demodulation of MCCH (PDSCH) via PDCCH (with MCCH-RNTI = FFFD)
+  5. MCCH contains MBSBroadcastConfiguration
+  6. Obtain configuration of MTCH within MBSBroadcastConfiguration and G-RNTIs via mbs-SessionInfoList within MBSBroadcastConfiguration
+  7. Demodulation of MTCH (PDSCH) with G-RNTI
+
 ## RRC: MBS Broadcast
 ### Acquisition of MBS Broadcast information via MCCH
 * Procedures in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 5.9**
