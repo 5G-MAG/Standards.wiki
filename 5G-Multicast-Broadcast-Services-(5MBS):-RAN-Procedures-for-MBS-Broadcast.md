@@ -62,7 +62,7 @@
 
 ## PDCP: MBS Broadcast
 
-# RRC messages ASN.1
+# Annex: RRC messages ASN.1
 For definitions refer to **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 6.2.2**
 ## SIB20
 ```
