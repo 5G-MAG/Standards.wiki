@@ -1,4 +1,4 @@
-# Profiling
+# Specification profiling
 ## Go to [RAN Procedures for MBS Broadcast](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-RAN-Procedures-for-MBS-Broadcast)
 
 # Quick list of references
