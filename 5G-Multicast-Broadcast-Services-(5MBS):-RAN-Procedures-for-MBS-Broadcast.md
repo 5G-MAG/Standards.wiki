@@ -1,4 +1,4 @@
-# Profiling: Control Plane
+# Control Plane
 ## Summary of the RAN procedures to acquire MCCH and MTCH:
   1. Obtain MIB
   2. Obtain SIB1 (points to SIB20)
@@ -51,7 +51,7 @@
 * Value of LCID for MBS broadcast on DL-SCH in **[3GPP TS 38.321](https://www.3gpp.org/DynaReport/38321.htm) Table 6.2.1-1c**
 * RNTI values MCCH-RNTI = FFFD in **[3GPP TS 38.321](https://www.3gpp.org/DynaReport/38321.htm) Table 7.1-1**
 
-# Profiling: User Plane
+# User Plane
 ## SDAP: MBS Broadcast
 * SDAP architecture in **[3GPP TS 37.324](https://www.3gpp.org/DynaReport/37324.htm) Clause 4.2**
   * The SDAP sublayer is configured for MRBs by RRC. The SDAP sublayer maps MBS QoS flows to MRBs (mapping between an MBS QoS flow and an MRB for DL).
