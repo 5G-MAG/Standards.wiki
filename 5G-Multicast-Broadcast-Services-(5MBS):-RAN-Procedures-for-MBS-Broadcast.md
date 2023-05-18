@@ -1,4 +1,3 @@
-# Control Plane
 ## Summary of the RAN procedures to acquire MCCH and MTCH:
   1. Obtain MIB
   2. Obtain SIB1 (points to SIB20)
@@ -7,6 +6,7 @@
   5. MCCH contains MBSBroadcastConfiguration
   6. Obtain configuration of MTCH within MBSBroadcastConfiguration and G-RNTIs via mbs-SessionInfoList within MBSBroadcastConfiguration
   7. Demodulation of MTCH (PDSCH) with G-RNTI
+# Control Plane
 ## RRC: MBS Broadcast
 ### Acquisition of MBS Broadcast information via MCCH
 * Procedures in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 5.9**
