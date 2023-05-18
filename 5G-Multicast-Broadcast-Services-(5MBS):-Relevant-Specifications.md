@@ -49,8 +49,8 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 * Procedures in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 5.9**
   * Acquisition of MCCH: via SIB20, included in SIBTypeInfo in SIB1. MCCH transmission indicated via PDCCH (MCCH-RNTI)
   * Configuration information in MCCH via _MBSBroadcastConfiguration_
-* Definition of _SIB20_ in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 6.2.2**: SIB20 contains the information required to acquire the MCCH/MTCH configuration for MBS broadcast
-* Definition of _MBSBroadcastConfiguration_ in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 6.2.2**: The MBSBroadcastConfiguration message contains the control information applicable for MBS broadcast services transmitted via broadcast MRB
+* Definition of _SIB20_ in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 6.2.2**: SIB20 contains the information required to acquire the MCCH/MTCH configuration for MBS broadcast. [Go to ASN.1](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications#sib20).
+* Definition of _MBSBroadcastConfiguration_ in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 6.2.2**: The MBSBroadcastConfiguration message contains the control information applicable for MBS broadcast services transmitted via broadcast MRB. [Go to ASN.1](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications#MBSBroadcastConfiguration).
  * MBS information elements in **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm) Clause 6.3.6**
 
 ### Broadcast MRB configuration
