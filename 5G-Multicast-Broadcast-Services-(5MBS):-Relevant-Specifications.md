@@ -9,6 +9,7 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 * [3GPP TS 29.580](https://www.3gpp.org/DynaReport/29580.htm) - 5G System; Multicast/Broadcast Service Function services; Stage 3
 * [3GPP TS 29.581](https://www.3gpp.org/DynaReport/29581.htm) - 5G System; Multicast/Broadcast Service Transport Services; Stage 3
 
+## 5G Core Network specifications
 
 ## NR and NG-RAN specifications
 * [3GPP TS 38.300](https://www.3gpp.org/DynaReport/38300.htm) - NR; NR and NG-RAN Overall Description
