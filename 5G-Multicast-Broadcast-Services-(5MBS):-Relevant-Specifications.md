@@ -180,7 +180,6 @@ PDSCH-ConfigPTM-r17 ::= SEQUENCE {
 ```
 
 ## MBSBroadcastConfiguration 
-The MBSBroadcastConfiguration message contains the control information applicable for MBS broadcast services transmitted via broadcast MRB.
 ```
 -- ASN1START
 -- TAG-MBSBROADCASTCONFIGURATION-START
