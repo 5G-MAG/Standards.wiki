@@ -70,7 +70,7 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 
 ## PDCP: MBS Broadcast
 * Procedures in **[3GPP TS 38.323](https://www.3gpp.org/DynaReport/38323.htm) Clause 5**
-  * A PDCP entity associated with MRB can be configured by upper layers *[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm)** to use header compression. 
+  * A PDCP entity associated with MRB can be configured by upper layers **[3GPP TS 38.331](https://www.3gpp.org/DynaReport/38331.htm)** to use header compression. 
   * Protocol data units, formats, and parameters in **[3GPP TS 38.323](https://www.3gpp.org/DynaReport/38323.htm) Clause 6**
   * State variables, constants, and timers in **[3GPP TS 38.323](https://www.3gpp.org/DynaReport/38323.htm) Clause 7**
 
