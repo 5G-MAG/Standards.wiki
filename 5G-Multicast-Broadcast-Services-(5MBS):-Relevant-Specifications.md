@@ -11,6 +11,26 @@ This is a list of specifications in the scope of 5G Multicast-Broadcast Services
 
 ## 5G Core Network specifications
 
+### MBS architecture
+* [3GPP TS 23.247](https://www.3gpp.org/DynaReport/23247.htm) - Architectural enhancements for 5G multicast-broadcast services
+
+### Network Function services
+* [3GPP TS 29.532](https://www.3gpp.org/DynaReport/29532.htm) - 5G System; 5G Multicast-Broadcast Session Management Services; Stage 3
+* [3GPP TS 29.537](https://www.3gpp.org/DynaReport/29537.htm) - 5G System; Multicast/Broadcast Policy Control services; Stage 3
+### Protocols
+* [3GPP TS 29.244](https://www.3gpp.org/DynaReport/29244.htm) - Interface between the Control Plane and the User Plane nodes
+* [3GPP TS 38.413](https://www.3gpp.org/DynaReport/38413.htm) - NG-RAN; NG Application Protocol (NGAP)
+* [3GPP TS 24.501](https://www.3gpp.org/DynaReport/24501.htm) - Non-Access-Stratum (NAS) protocol for 5G System (5GS); Stage 3
+* [3GPP TS 29.281](https://www.3gpp.org/DynaReport/29281.htm) - General Packet Radio System (GPRS) Tunnelling Protocol User Plane (GTPv1-U)
+
+#### Control plane
+* PFCP (29.244)
+* NGAP (38.413)
+* NAS (24.501)
+
+#### User plane
+* GTPU (29.281)
+
 ## NR and NG-RAN specifications
 * [3GPP TS 38.300](https://www.3gpp.org/DynaReport/38300.htm) - NR; NR and NG-RAN Overall Description
 * [3GPP TS 38.401](https://www.3gpp.org/DynaReport/38401.htm) - NG-RAN; Architecture description
