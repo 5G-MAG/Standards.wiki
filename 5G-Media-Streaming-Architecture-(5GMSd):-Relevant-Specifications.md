@@ -1,4 +1,4 @@
-This is a list of specifications in the scope of 5G Media Streaming.
+This is a list of specifications in the scope of 5G Downlink Media Streaming.
 
 ## Main specifications
 * [ETSI TS 126 501](https://portal.etsi.org/webapp/workprogram/Report_WorkItem.asp?WKI_ID=67203) - 5G Media Streaming (
