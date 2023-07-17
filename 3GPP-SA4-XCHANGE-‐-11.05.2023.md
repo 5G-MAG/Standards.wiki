@@ -1,5 +1,5 @@
-# 11/05/2023 - 3GPP SA4 XCHANGE
-## Agenda & Notes
+# Agenda
+
 * Quick update on 5G-MAG Reference Tools
   * Progress implementing the 5G Media Streaming specifications:
     * 5G-MAG Reference Tools at a glance: https://github.com/5G-MAG/Getting-Started/wiki
@@ -30,8 +30,7 @@
 * For discussion:
   * [5GMS Downlink Network Assistance - Synergy to Common Media Server Data](https://github.com/5G-MAG/Standards/issues/63)
   * [Discussion Item: Signaling of DRM information via ServiceAccessInformation](https://github.com/5G-MAG/Standards/issues/49)
-## Issues to be covered at the session
+# Issues to be covered at the session
 See [Kanban board](https://github.com/5G-MAG/Standards/projects/2).
-## Next meeting
+# Date of next meeting
 TBD
-***
