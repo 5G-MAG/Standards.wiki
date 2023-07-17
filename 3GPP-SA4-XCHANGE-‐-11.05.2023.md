@@ -1,5 +1,5 @@
 # 11/05/2023 - 3GPP SA4 XCHANGE
-## Agenda
+## Agenda & Notes
 * Quick update on 5G-MAG Reference Tools
   * Progress implementing the 5G Media Streaming specifications:
     * 5G-MAG Reference Tools at a glance: https://github.com/5G-MAG/Getting-Started/wiki
