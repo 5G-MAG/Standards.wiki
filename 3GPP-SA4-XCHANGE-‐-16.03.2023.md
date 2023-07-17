@@ -1,5 +1,5 @@
-# 16/03/2023 - 3GPP SA4 XCHANGE
-## Agenda & Notes
+# Agenda
+
 ### What 5G-MAG does
 
 * Provide **insight into specs** towards development/implementation (https://www.5g-mag.com/tech-xchanges)
@@ -42,10 +42,10 @@ Contributions: https://www.5g-mag.com/repositories
   * 5G-MAG is aware that both SA4#123-e and SA4#124 Berlin feed into SA#100 Taipei, so the next opportunity to see agreed changes after Easter will be in late June.
 * 5G-MAG intends to participate in the upcoming **3GPP Rel-19 Workshops** in our role as Market Representation Partner of 3GPP. We would like to understand the plans for SA4 on such workshops (schedule, thoughts, …)
 
-## Issues to be covered at the session
+# Issues to be covered at the session
 See [Kanban board](https://github.com/5G-MAG/Standards/projects/2).
 
-## Next meeting
+# Date of next meeting
 
 Thursday, 4th May and Thursday, 11th May fall approximately halfway between SA4#123-e and SA4#124.
 
