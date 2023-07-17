@@ -61,6 +61,7 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
 
 - [#65](/5G-MAG/Standards/issues/65) TS26.512 MetricsReportingConfiguration scheme cardinality does not match YAML definition
   - Apparent discrepancy to be confirmed by SA4 experts.
+  - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105.
 - [#67](/5G-MAG/Standards/issues/67) TS26.512 - Typo in word "Metrics" - Should be named "metrics".
   - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105 table 11.2.3.1-1, but this really needs fixing in Rel-17 too.
 - [#69](/5G-MAG/Standards/issues/69) TS 26.512 - Handling of 3XX HTTP redirects via interface at M2d
