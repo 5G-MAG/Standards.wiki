@@ -40,7 +40,7 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
 
 - [#49](/5G-MAG/Standards/issues/49) Discussion Item: Signaling of DRM information via Service Access Information
 - [#63](/5G-MAG/Standards/issues/63) Discussion: 5GMS Downlink Network Assistance - Synergy to Common Media Server Data
-  - See discussion paper in [S4aI230122](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230122.zip].
+  - See discussion paper in [S4aI230122](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230122.zip).
 - [#72](/5G-MAG/Standards/issues/72) Discussion: TS26.512 - How is consumption reporting triggered?
 
 ### Issues previously adopted but carried over from a previous meeting cycle
