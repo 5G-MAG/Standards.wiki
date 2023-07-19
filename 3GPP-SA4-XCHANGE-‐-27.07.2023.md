@@ -66,15 +66,15 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
   - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105 table 11.2.3.1-1, but this really needs fixing in Rel-17 too.
 - [#69](/5G-MAG/Standards/issues/69) TS 26.512 - Handling of 3XX HTTP redirects via interface at M2d
   - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105 but this really needs fixing in Rel-16 and Rel-17 too.
-- [#71](/5G-MAG/Standards/issues/71) TS26.512 - How to choose a address from clientConsumptionReportingConfiguration.serverAddresses array for consumption reporting
+- [#71](/5G-MAG/Standards/issues/71) TS26.512 - How to choose a address from `clientConsumptionReportingConfiguration.serverAddresses` array for consumption reporting
   - Historical precedent for QoE metrics reporting in TS 26.247 annex F is random selection for load balancing.
-- [#73](/5G-MAG/Standards/issues/73) TS26.512 - Consumption reporting: How is aspId for POST url generated?
+- [#73](/5G-MAG/Standards/issues/73) TS26.512 - Consumption reporting: How is `aspId` for POST URL generated?
   - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105 proposing change to API in Rel-18 to use `provisioningSessionId` instead of `aspId`.
 - [#74](/5G-MAG/Standards/issues/74) Possible inconsistency in specification of Service Data Flow Description
   - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105.
 - [#75](/5G-MAG/Standards/issues/75) TS 26.512: Network Assistance recommendation and boost time windows
   - Proposal to explicitly signal the duration of the validity window of bit rate recommendations and delivery boosts using HTTP cache control response headers.
-- [#76](/5G-MAG/Standards/issues/76) TS 26.512 M5 createNetworkAssistanceSession request body not specified in the OpenAPI YAML
+- [#76](/5G-MAG/Standards/issues/76) TS 26.512: `NetworkAssistanceSession` Request body not specified in the OpenAPI YAML for M5 `createNetworkAssistanceSession` operation
   - Apparent discrepancy, but original intent needs to be confirmed by SA4 experts.
 - [#78](/5G-MAG/Standards/issues/78) 5GMSd - QoE Metrics Reporting - Clarification on sampling rate for buffer level
   - Proposed general solution applicable to _all_ QoE metrics (not just buffer level) is to add `samplingPeriod` to M1 `MetricsReportingConfiguration` and M5 `ServiceAccessInformation.clientMetricsReportingConfiguration`.
