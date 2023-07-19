@@ -9,14 +9,14 @@
 
 See [Kanban board](https://github.com/5G-MAG/Standards/projects/2) for overview of open issues.
 
-## TS 26.247
+## TS 26.247 - Progressive Download and Dynamic Adaptive Streaming over HTTP (3GP-DASH)
 
 ### New issues targeting approval at SA#101 Bangalore
 
 - [#79](/5G-MAG/Standards/issues/79) 5GMSd - QoE Metrics Reporting - Inconsistency with `HTTPList`.
 
 
-## TS 26.501
+## TS 26.501 - 5G Media Streaming (5GMS); General description and architecture
 
 ### New issues targeting approval at SA#101 Bangalore
 
@@ -25,7 +25,7 @@ See [Kanban board](https://github.com/5G-MAG/Standards/projects/2) for overview 
   - Should this error reporting feature be removed completely from TS 26.501 in Rel-16, Rel-17 and Rel-18 since an error reporting endpoint has never been specified at stage-3?
 
 
-## TS 26.512
+## TS 26.512 - 5G Media Streaming (5GMS); Protocols
 
 ### Issues resolved at SA#100 Taipei
 
@@ -82,7 +82,7 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
   - Should this change also be made to TS 26.512 Rel-16?
 
 
-## TS 26.517
+## TS 26.517 - 5G Multicast-Broadcast User Services; Protocols and Formats
 
 ### Issues resolved at SA#100 Taipei
 
