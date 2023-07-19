@@ -15,7 +15,7 @@ See [Kanban board](https://github.com/5G-MAG/Standards/projects/2) for overview 
 
 - [#79](/5G-MAG/Standards/issues/79) 5GMSd - QoE Metrics Reporting - Inconsistency with `HTTPList`.
 
-...
+
 ## TS 26.501 - 5G Media Streaming (5GMS); General description and architecture
 
 ### New issues targeting approval at SA#101 Bangalore
