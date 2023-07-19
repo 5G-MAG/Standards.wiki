@@ -74,7 +74,7 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
   - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105.
 - [#75](/5G-MAG/Standards/issues/75) TS 26.512: Network Assistance recommendation and boost time windows
   - Proposal to explicitly signal the duration of the validity window of bit rate recommendations and delivery boosts using HTTP cache control response headers.
-- [#76](/5G-MAG/Standards/issues/76) TS 26.512: `NetworkAssistanceSession` Request body not specified in the OpenAPI YAML for M5 `createNetworkAssistanceSession` operation
+- [#76](/5G-MAG/Standards/issues/76) TS 26.512: `NetworkAssistanceSession` Request body not specified in the OpenAPI YAML for M5 *createNetworkAssistanceSession* operation
   - Apparent discrepancy, but original intent needs to be confirmed by SA4 experts.
 - [#78](/5G-MAG/Standards/issues/78) 5GMSd - QoE Metrics Reporting - Clarification on sampling rate for buffer level
   - Proposed general solution applicable to _all_ QoE metrics (not just buffer level) is to add `samplingPeriod` to M1 `MetricsReportingConfiguration` and M5 `ServiceAccessInformation.clientMetricsReportingConfiguration`.
