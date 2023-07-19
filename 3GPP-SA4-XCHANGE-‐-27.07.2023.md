@@ -80,7 +80,9 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
   - Proposed general solution applicable to _all_ QoE metrics (not just buffer level) is to add `samplingPeriod` to M1 `MetricsReportingConfiguration` and M5 `ServiceAccessInformation.clientMetricsReportingConfiguration`.
   - This would align TS 26.512 Rel-17 with recent Qualcomm CR0003 to TS 26.532 Rel-17.
   - Should this change also be made to TS 26.512 Rel-16?
-
+- [#80](/5G-MAG/Standards/issues/80) 5GMS AF treatment of Network Assistance Session resource
+  - How should 5GMS AF behave if a QoS is requested when creating a Network Assistance Session, but no Policy Template is cited?
+  - And how should it behave if both of these are included when creating a Network Assistance Session?
 
 ## TS 26.517 - 5G Multicast-Broadcast User Services; Protocols and Formats
 
