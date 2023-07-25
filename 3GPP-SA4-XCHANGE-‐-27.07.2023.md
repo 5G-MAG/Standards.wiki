@@ -62,17 +62,17 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
 
 - [#65](/5G-MAG/Standards/issues/65) TS26.512 MetricsReportingConfiguration scheme cardinality does not match YAML definition
   - Apparent discrepancy to be confirmed by SA4 experts.
-  - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105.
+  - See **TS 26.512 Rel-17 CR0037** in [S4aI230105](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230105.zip).
 - [#67](/5G-MAG/Standards/issues/67) TS26.512 - Typo in word "Metrics" - Should be named "metrics".
-  - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105 table 11.2.3.1-1, but this really needs fixing in Rel-17 too.
+  - See **TS 26.512 Rel-17 CR0037** in [S4aI230105](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230105.zip) table 11.2.3.1-1, but this really needs fixing in Rel-17 too.
 - [#69](/5G-MAG/Standards/issues/69) TS 26.512 - Handling of 3XX HTTP redirects via interface at M2d
-  - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105 but this really needs fixing in Rel-16 and Rel-17 too.
+  - See **TS 26.512 Rel-17 CR0037** in [S4aI230105](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230105.zip) but this really needs fixing in Rel-16 and Rel-17 too.
 - [#71](/5G-MAG/Standards/issues/71) TS26.512 - How to choose a address from `clientConsumptionReportingConfiguration.serverAddresses` array for consumption reporting
   - Historical precedent for QoE metrics reporting in TS 26.247 annex F is random selection for load balancing.
 - [#73](/5G-MAG/Standards/issues/73) TS26.512 - Consumption reporting: How is `aspId` for POST URL generated?
-  - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105 proposing change to API in Rel-18 to use `provisioningSessionId` instead of `aspId`.
+  - See **TS 26.512 Rel-17 CR0037** in [S4aI230105](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230105.zip) proposing change to API in Rel-18 to use `provisioningSessionId` instead of `aspId`.
 - [#74](/5G-MAG/Standards/issues/74) Possible inconsistency in specification of Service Data Flow Description
-  - Work-in-progress **TS 26.512 Rel-17 CR0037** in S4aI230105.
+  - See **TS 26.512 Rel-17 CR0037** in [S4aI230105](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230105.zip).
 - [#75](/5G-MAG/Standards/issues/75) TS 26.512: Network Assistance recommendation and boost time windows
   - Proposal to explicitly signal the duration of the validity window of bit rate recommendations and delivery boosts using HTTP cache control response headers.
 - [#76](/5G-MAG/Standards/issues/76) TS 26.512: `NetworkAssistanceSession` Request body not specified in the OpenAPI YAML for M5 *createNetworkAssistanceSession* operation
