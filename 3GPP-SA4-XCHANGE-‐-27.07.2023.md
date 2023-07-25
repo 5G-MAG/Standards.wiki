@@ -42,6 +42,7 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
 - [#63](/5G-MAG/Standards/issues/63) Discussion: 5GMSd Network Assistance - Synergy with CTA-Wave Common Media Server Data (CMSD)
   - See discussion paper in [S4aI230122](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230122.zip).
 - [#72](/5G-MAG/Standards/issues/72) Discussion: TS26.512 - How is consumption reporting triggered?
+= [#82](/5G-MAG/Standards/issues/82) TS 26.512: Media streaming session identifier
 
 ### Issues previously adopted but carried over from a previous meeting cycle
 
