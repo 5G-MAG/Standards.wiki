@@ -32,7 +32,7 @@ See [Kanban board](https://github.com/5G-MAG/Standards/projects/2) for overview 
 - [#59](/5G-MAG/Standards/issues/59) Disambiguate Media Player Entry data types at M1 and M5
 - [#60](/5G-MAG/Standards/issues/60) Clarification on TS 26.512 `ServiceAccessInformation.networkAssistanceConfiguration.serverAddresses` values
 - [#62](/5G-MAG/Standards/issues/62) TS 26.512 Policy Template state reasons
-- [#64](/5G-MAG/Standards/issues/64) TS 26.512: Signalling of domainNameAliases during server certificate creation
+- [#64](/5G-MAG/Standards/issues/64) TS 26.512: Signalling of `domainNameAliases` during server certificate creation
 
 Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V17.5.0**.
 
@@ -42,7 +42,9 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
 - [#63](/5G-MAG/Standards/issues/63) Discussion: 5GMSd Network Assistance - Synergy with CTA-Wave Common Media Server Data (CMSD)
   - See discussion paper in [S4aI230122](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230122.zip).
 - [#72](/5G-MAG/Standards/issues/72) Discussion: TS26.512 - How is consumption reporting triggered?
+  - Daniel has already found some answers to the equivalent problem for QoE metrics reporting.
 - [#82](/5G-MAG/Standards/issues/82) TS 26.512: Media streaming session identifier
+  - The need for an identifier that allows UE data (of the same or different types) to be correlated after their exposure as Events.
 
 ### Issues previously adopted but carried over from a previous meeting cycle
 
