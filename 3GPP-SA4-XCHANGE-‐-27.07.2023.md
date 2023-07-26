@@ -45,6 +45,8 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
   - Daniel has already found some answers to the equivalent problem for QoE metrics reporting.
 - [#82](/5G-MAG/Standards/issues/82) TS 26.512: Media streaming session identifier
   - The need for an identifier that allows UE data (of the same or different types) to be correlated after their exposure as Events.
+  - New Rel-18 feature _versus_ essential correction to Rel-17?
+  - Need for stage-2 motivation in TS 26.501?
 
 ### Issues previously adopted but carried over from a previous meeting cycle
 
