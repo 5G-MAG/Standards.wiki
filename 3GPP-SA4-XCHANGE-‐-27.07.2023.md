@@ -100,11 +100,11 @@ Published as **[TS 26.517](https://www.3gpp.org/DynaReport/26517.htm#versions) V
 ### Issues previously adopted and targeting approval at SA#101 Bangalore
 
 - [#53](/5G-MAG/Standards/issues/53) Applicability of Schedule Description metadata unit in MBS User Service Announcement is inconsistent
-  - Proposed clarification included in Qualcomm TS 26.517 Rel-17 CR0001r11 in [S4aI230117](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230117.zip).
+  - Proposed clarification included in Qualcomm **TS 26.517 Rel-17 CR0001r11** in [S4aI230117](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230117.zip).
 - [#54](/5G-MAG/Standards/issues/54) Add a figure to illustrate JSON-based syntax of MBS User Service Announcement
   - Replacement figure included in Qualcomm **TS 26.517 Rel-17 CR0001r11** in [S4aI230117](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230117.zip).
 - [#55](/5G-MAG/Standards/issues/55) Clarify population of Schedule Description metadata unit in MBS User Service Announcement
-  - Wholesale redrafted in CR0001 will hopefully flush this issue out.
+  - Wholesale redraft in next revision of **TS 26.517 Rel-17 CR0001** will hopefully flush this issue out.
 - [#56](/5G-MAG/Standards/issues/56) Specify mechanism for discovery of MBS User Service Announcement by MBS Client
   - Stage-2 procedures clarified during previous meeting cycle in TS 26.502 V17.5.0 clause 5.4 (see above).
   - Stage-3 API proposal in **TS 26.517 Rel-17 CR0010** in [S4aI230124](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230124.zip).
