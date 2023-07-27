@@ -38,11 +38,11 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
 
 ### Discussions
 
-- [#49](/5G-MAG/Standards/issues/49) Discussion Item: Signaling of DRM information via Service Access Information
-- [#63](/5G-MAG/Standards/issues/63) Discussion: 5GMSd Network Assistance - Synergy with CTA-Wave Common Media Server Data (CMSD)
-  - See discussion paper in [S4aI230122](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230122.zip).
-- [#72](/5G-MAG/Standards/issues/72) Discussion: TS26.512 - How is consumption reporting triggered?
-  - Daniel has already found some answers to the equivalent problem for QoE metrics reporting.
+- ~~[#49](/5G-MAG/Standards/issues/49) Discussion Item: Signaling of DRM information via Service Access Information~~
+- ~~[#63](/5G-MAG/Standards/issues/63) Discussion: 5GMSd Network Assistance - Synergy with CTA-Wave Common Media Server Data (CMSD)~~
+  - ~~See discussion paper in [S4aI230122](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230122.zip).~~
+- ~~[#72](/5G-MAG/Standards/issues/72) Discussion: TS26.512 - How is consumption reporting triggered?~~
+  - ~~Daniel has already found some answers to the equivalent problem for QoE metrics reporting.~~
 - [#82](/5G-MAG/Standards/issues/82) TS 26.512: Media streaming session identifier
   - The need for an identifier that allows UE data (of the same or different types) to be correlated after their exposure as Events.
   - New Rel-18 feature _versus_ essential correction to Rel-17?
@@ -77,14 +77,14 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
   - See **TS 26.512 Rel-17 CR0037** in [S4aI230105](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230105.zip) proposing change to API in Rel-18 to use `provisioningSessionId` instead of `aspId`.
 - [#74](/5G-MAG/Standards/issues/74) Possible inconsistency in specification of Service Data Flow Description
   - See **TS 26.512 Rel-17 CR0037** in [S4aI230105](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230105.zip).
-- [#75](/5G-MAG/Standards/issues/75) TS 26.512: Network Assistance recommendation and boost time windows
-  - Proposal to explicitly signal the duration of the validity window of bit rate recommendations and delivery boosts using HTTP cache control response headers.
-- [#76](/5G-MAG/Standards/issues/76) TS 26.512: `NetworkAssistanceSession` Request body not specified in the OpenAPI YAML for M5 *createNetworkAssistanceSession* operation
-  - Apparent discrepancy, but original intent needs to be confirmed by SA4 experts.
 - [#78](/5G-MAG/Standards/issues/78) 5GMSd - QoE Metrics Reporting - Clarification on sampling rate for buffer level
   - Proposed general solution applicable to _all_ QoE metrics (not just buffer level) is to add `samplingPeriod` to M1 `MetricsReportingConfiguration` and M5 `ServiceAccessInformation.clientMetricsReportingConfiguration`.
   - This would align TS 26.512 Rel-17 with Charles Lo's final **TS 26.532 Rel-17 CR0003**.
   - Should this change also be made to TS 26.512 Rel-16?
+- [#75](/5G-MAG/Standards/issues/75) TS 26.512: Network Assistance recommendation and boost time windows
+  - Proposal to explicitly signal the duration of the validity window of bit rate recommendations and delivery boosts using HTTP cache control response headers.
+- [#76](/5G-MAG/Standards/issues/76) TS 26.512: `NetworkAssistanceSession` Request body not specified in the OpenAPI YAML for M5 *createNetworkAssistanceSession* operation
+  - Apparent discrepancy, but original intent needs to be confirmed by SA4 experts.
 - [#80](/5G-MAG/Standards/issues/80) 5GMS AF treatment of Network Assistance Session resource
   - How should 5GMS AF behave if a QoS is requested when creating a Network Assistance Session, but no Policy Template is cited?
   - And how should it behave if both of these are included when creating a Network Assistance Session?
