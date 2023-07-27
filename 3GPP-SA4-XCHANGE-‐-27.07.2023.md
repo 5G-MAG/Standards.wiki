@@ -55,10 +55,10 @@ Published as **[TS 26.512](https://www.3gpp.org/DynaReport/26512.htm#versions) V
 - [#61]() TS 26.512 Policy Template state change events
   - Maybe add something later in Rel-18?
 
-### Issues previously adopted and targeting approval at SA#101 Bangalore
+### Issues previously adopted and targeting endorsement at SA#101 Bangalore
 
 - [#33](/5G-MAG/Standards/issues/33) Use of `aspId` and `externalApplicationId` in *M1_ProvisioningSession_createProvisioningSession*
-  - Maybe include a clarification to **TS 26.512 Rel-17 CR0037**?
+  - Maybe include a clarification to **TS 26.512 Rel-18 CR0036** or **TS 26.512 Rel-17 CR0037**?
 - [#42](/5G-MAG/Standards/issues/42) Specify client-facing 5GMS AF host name to be used by Media Session Handler at M5
   - See **TS 26.512 Rel-18 CR0036** in [S4aI230104](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230104.zip) clause 6.1A.2.
 
