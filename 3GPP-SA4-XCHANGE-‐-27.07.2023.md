@@ -1,7 +1,7 @@
 # Agenda
 
 1. Quick update on 5G-MAG Reference Tools.
-1. Quick summary of progress on issues at SA4#123-e.
+1. Quick summary of progress on issues at SA4#124 Berlin.
 1. Look ahead to issues for consideration at SA4#125 Gothenburg.
 1. Discussion topics.
 
