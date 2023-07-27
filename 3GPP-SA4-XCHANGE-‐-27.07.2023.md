@@ -1,9 +1,18 @@
 # Agenda
 
-1. Quick update on 5G-MAG Reference Tools.
-1. Quick summary of progress on issues at SA4#124 Berlin.
-1. Look ahead to issues for consideration at SA4#125 Gothenburg.
-1. Discussion topics.
+1. Quick update on 5G-MAG activities.
+    * Input to 3GPP Release 19 RAN and SA workshops: https://5g-mag.com/standards#membersviews
+    * Input on concrete SA4 topics planned for December
+    * Kick-off work on 5G Uplink Media Streaming
+    * Everybody is invited to visit us at IBC https://www.5g-mag.com/post/5g-mag-ibc2023
+      * 5G-MAG Meet & Greet on Saturday 16th September at 10 CEST: https://www.5g-mag.com/post/5g-mag-meetup-at-ibc-2023
+      * Planning dedicated session around topics
+      * Demos on 5G Media Streaming and 5G Broadcast
+2. Quick update on 5G-MAG Reference Tools.
+    * Update on projects: https://developer.5g-mag.com and https://github.com/orgs/5G-MAG/projects
+3. Quick summary of progress on issues at SA4#124 Berlin.
+4. Look ahead to issues for consideration at SA4#125 Gothenburg.
+5. Discussion topics.
 
 # Issues to be covered at the session
 
