@@ -17,8 +17,16 @@ See [Kanban board](https://github.com/5G-MAG/Standards/projects/2) for overview 
 
 Published as TS 26.247 [V16.8.1](https://www.3gpp.org/ftp/Specs/archive/26_series/26.247/26247-g81.zip) and [V17.4.1](https://www.3gpp.org/ftp/Specs/archive/26_series/26.247/26247-h41.zip).
 
+### New issues targeting approval at SA#102 Edinburgh
+
+None.
+
 
 ## TS 26.346 - MBMS; Protocols and codecs
+
+### Issues resolved at SA#101 Bangalore
+
+None.
 
 ### New issues targeting approval at SA#102 Edinburgh
 
