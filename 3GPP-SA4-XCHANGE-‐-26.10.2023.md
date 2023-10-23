@@ -88,7 +88,7 @@ Published as TS 26.512 [V16.11.0](https://www.3gpp.org/ftp/Specs/archive/26_seri
 
 #### Issues already tackled in TS 26.512 CR0054:
 
-See **TS 26.512 Rel-17 CR0054** in [S4aI230150](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230150.zip).
+See **TS 26.512 Rel-17 CR0054** in S4aI230145.
 
 1. [#86](/5G-MAG/Standards/issues/86) TS 26.512: Fix inconsistent name of client metrics reporting configuration property in Service Access Information
    - Corrected simple typo in YAML.
