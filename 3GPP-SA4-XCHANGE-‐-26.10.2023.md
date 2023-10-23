@@ -35,6 +35,10 @@ Published as TS 26.247 [V16.8.1](https://www.3gpp.org/ftp/Specs/archive/26_serie
 
 Published as TS 26.501 [V16.12.0](https://www.3gpp.org/ftp/Specs/archive/26_series/26.501/26501-gc0.zip), [V17.7.0](https://www.3gpp.org/ftp/Specs/archive/26_series/26.501/26501-h70.zip) and [18.3.1](https://www.3gpp.org/ftp/Specs/archive/26_series/26.501/26501-i31.zip).
 
+### New issues targeting approval at SA#102 Edinburgh
+
+None.
+
 
 ## TS 26.512 - 5G Media Streaming (5GMS); Protocols
 
@@ -130,7 +134,7 @@ Most issues are being dealt with (at low priority) in **TS 26.517 Rel-17 CR0001*
 - [#57](/5G-MAG/Standards/issues/57) Clarification of Byte Range Object Repair
   - Late contribution **TS 26.517 Rel-17 CR0009r2** in [S4-231001](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/TSGS4_124_Berlin/Docs/S4-231001.zip) has been merged into **TS 26.517 Rel-17 CR0001r11** in [S4aI230117](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230117.zip)
 
-### New issues targeting approval at SA#101 Bangalore
+### New issues targeting approval at SA#102 Edinburgh
 
 None.
 
