@@ -61,12 +61,10 @@ Published as TS 26.512 [V16.11.0](https://www.3gpp.org/ftp/Specs/archive/26_seri
 
 ### Issues previously adopted but carried over from a previous meeting cycle
 
-- [#42](/5G-MAG/Standards/issues/42) Specify client-facing 5GMS AF host name to be used by Media Session Handler at M5
-  - See **TS 26.512 Rel-18 CR0036** in [S4aI230104](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230104.zip) clause 6.1A.2.
 - [#45](/5G-MAG/Standards/issues/45) Specify methods in the M6 Media Session Handling client API to invoke 5GMS network assistance
   - Maybe something in the next meeting cycle?
 - [#61](/5G-MAG/Standards/issues/61) TS 26.512 Policy Template state change events
-  - Maybe add something later in Rel-18?
+  - Maybe add something in Rel-18?
 - [#82](/5G-MAG/Standards/issues/82) TS 26.512: Media streaming session identifier
   - The need for an identifier that allows UE data (of the same or different types) to be correlated after their exposure as Events.
   - New Rel-18 feature _versus_ essential correction to Rel-17?
@@ -92,40 +90,49 @@ Published as TS 26.512 [V16.11.0](https://www.3gpp.org/ftp/Specs/archive/26_seri
 
 See **TS 26.512 Rel-17 CR0054** in [S4aI230150](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230150.zip).
 
-# [#86](/5G-MAG/Standards/issues/86) TS 26.512: Fix inconsistent name of client metrics reporting configuration property in Service Access Information
-  - Corrected simple typo in YAML.
-# [#88](/5G-MAG/Standards/issues/88) TS 26.512 - Use of Read-only mandatory fields in *PolicyTemplate* resource
-# [#89](/5G-MAG/Standards/issues/89) TS 26.512 - Make *externalReference* and *applicationSessionContext* optional properties of *PolicyTemplate* resource
-# [#93](/5G-MAG/Standards/issues/93) M5 Service Access Information - Inconsistency with *ConsumptionReportingConfiguration.accessReporting*
-# [#94](/5G-MAG/Standards/issues/94) Inadvisable use of response code 422 (Unprocessable Entity) by 5GMS AF at reference point M1
-# Not applicable.
-# [#95](/5G-MAG/Standards/issues/95) Unclear binding between *externalReference* and Policy Template identifier in M5 Service Access Information
-# [#96](/5G-MAG/Standards/issues/96) TS 26.512: M1 *ConsumptionReportingConfiguration.reportingInterval* value range not present in the OpenAPI YAML
-  - Updated YAML to specify *reportingInterval* > 0.
-# Not applicable.
-# Not applicable.
-# Not applicable.# [#33](/5G-MAG/Standards/issues/33) Use of *aspId* and *externalApplicationId* in *M1_ProvisioningSession_createProvisioningSession*
-  - Renamed *externalApplicaitonId* to *appId* and clarified need for NEF to map external Application Identifier to internal Application Identifier.
+1. [#86](/5G-MAG/Standards/issues/86) TS 26.512: Fix inconsistent name of client metrics reporting configuration property in Service Access Information
+   - Corrected simple typo in YAML.
+2. [#88](/5G-MAG/Standards/issues/88) TS 26.512 - Use of Read-only mandatory fields in *PolicyTemplate* resource
+   - Piloted use of *readOnly* YAML directive.
+3. [#89](/5G-MAG/Standards/issues/89) TS 26.512 - Make *externalReference* and *applicationSessionContext* optional properties of *PolicyTemplate* resource
+4. [#93](/5G-MAG/Standards/issues/93) M5 Service Access Information - Inconsistency with *ConsumptionReportingConfiguration.accessReporting*
+5. [#94](/5G-MAG/Standards/issues/94) Inadvisable use of response code 422 (Unprocessable Entity) by 5GMS AF at reference point M1
+   - Replaced with different HTTP response codes.
+7. [#95](/5G-MAG/Standards/issues/95) Unclear binding between *externalReference* and Policy Template identifier in M5 Service Access Information
+   - Introduced new *policyTemplateBindings* array to explicitly bind an external reference to a Policy Template identifier.
+8. [#96](/5G-MAG/Standards/issues/96) TS 26.512: M1 *ConsumptionReportingConfiguration.reportingInterval* value range not present in the OpenAPI YAML
+   - Updated YAML to specify *reportingInterval* > 0.
+12. [#33](/5G-MAG/Standards/issues/33) Use of *aspId* and *externalApplicationId* in *M1_ProvisioningSession_createProvisioningSession*
+    - Renamed *externalApplicaitonId* to *appId* and clarified need for NEF to map external Application Identifier to internal Application Identifier.
+
 
 ## TS 26.517 - 5G Multicast-Broadcast User Services; Protocols and Formats
 
 ### Issues resolved at SA#101 Bangalore
 
+- [#56](/5G-MAG/Standards/issues/56) Specify mechanism for discovery of MBS User Service Announcement by MBS Client
+  - Stage-2 procedures clarified during previous meeting cycle in TS 26.502 V17.5.0 clause 5.4.
+  - Stage-3 API proposal in **TS 26.517 Rel-17 CR0010r3** in [SP-230916](https://www.3gpp.org/ftp/TSG_SA/TSG_SA/TSGs_101_Bangalore_2023-09/Docs/SP-230916.zip) approved.
+
+Published in TS 26.517 [V17.4.0](https://www.3gpp.org/ftp/Specs/archive/26_series/26.517/26517-h40.zip).
+
 ### Issues previously adopted and targeting approval at SA#102 Edinburgh
+
+Most issues are being dealt with (at low priority) in **TS 26.517 Rel-17 CR0001**.
 
 - [#53](/5G-MAG/Standards/issues/53) Applicability of Schedule Description metadata unit in MBS User Service Announcement is inconsistent
   - Proposed clarification included in Qualcomm **TS 26.517 Rel-17 CR0001r11** in [S4aI230117](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230117.zip).
 - [#54](/5G-MAG/Standards/issues/54) Add a figure to illustrate JSON-based syntax of MBS User Service Announcement
   - Replacement figure included in Qualcomm **TS 26.517 Rel-17 CR0001r11** in [S4aI230117](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230117.zip).
 - [#55](/5G-MAG/Standards/issues/55) Clarify population of Schedule Description metadata unit in MBS User Service Announcement
+  - Still not tackled.
   - Wholesale redraft in next revision of **TS 26.517 Rel-17 CR0001** will hopefully flush this issue out.
-- [#56](/5G-MAG/Standards/issues/56) Specify mechanism for discovery of MBS User Service Announcement by MBS Client
-  - Stage-2 procedures clarified during previous meeting cycle in TS 26.502 V17.5.0 clause 5.4 (see above).
-  - Stage-3 API proposal in **TS 26.517 Rel-17 CR0010** in [S4aI230124](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230124.zip).
 - [#57](/5G-MAG/Standards/issues/57) Clarification of Byte Range Object Repair
   - Late contribution **TS 26.517 Rel-17 CR0009r2** in [S4-231001](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/TSGS4_124_Berlin/Docs/S4-231001.zip) has been merged into **TS 26.517 Rel-17 CR0001r11** in [S4aI230117](https://www.3gpp.org/ftp/TSG_SA/WG4_CODEC/3GPP_SA4_AHOC_MTGs/SA4_MBS/Docs/S4aI230117.zip)
 
 ### New issues targeting approval at SA#101 Bangalore
+
+None.
 
 
 # Date of next meeting
