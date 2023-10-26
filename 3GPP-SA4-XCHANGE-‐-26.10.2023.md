@@ -92,6 +92,7 @@ Published as TS 26.512 [V16.11.0](https://www.3gpp.org/ftp/Specs/archive/26_seri
 
 #### Recently raised issues for potential adoption by 5G-MAG and 3GPP SA4
 
+- [#89](/5G-MAG/Standards/issues/89) TS 26.512 - Make *externalReference* and *applicationSessionContext* optional properties of *PolicyTemplate* resource
 - [#90](/5G-MAG/Standards/issues/90) 5GMSd - Consumption Reporting - Clarification on duration property
 - [#91](/5G-MAG/Standards/issues/91) Clarification of *ConsumptionReportingUnit.mediaEndpointAddress* ambiguity
   - Discussion on the value of reporting endpoint address of both ends of reference point M4.
@@ -106,7 +107,6 @@ See **TS 26.512 Rel-17 CR0054** in [S4aI230145](https://www.3gpp.org/ftp/TSG_SA/
    - Corrected simple typo in YAML.
 2. [#88](/5G-MAG/Standards/issues/88) TS 26.512 - Use of Read-only mandatory fields in *PolicyTemplate* resource
    - Piloted use of *readOnly* YAML directive.
-3. [#89](/5G-MAG/Standards/issues/89) TS 26.512 - Make *externalReference* and *applicationSessionContext* optional properties of *PolicyTemplate* resource
 4. [#93](/5G-MAG/Standards/issues/93) M5 Service Access Information - Inconsistency with *ConsumptionReportingConfiguration.accessReporting*
 5. [#94](/5G-MAG/Standards/issues/94) Inadvisable use of response code 422 (Unprocessable Entity) by 5GMS AF at reference point M1
    - Replaced with different HTTP response codes.
