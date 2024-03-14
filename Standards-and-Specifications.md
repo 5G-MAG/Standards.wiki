@@ -4,13 +4,13 @@ For more information, check www.5g-mag.com/standards.
 
 ## Contents
 ### XR (eXtended Reality)
-* [XR-Related Specifications](https://github.com/5G-MAG/Standards/wiki/XR-(eXtended-Reality):-Relevant-Specifications)
+* [Specifications related to XR](https://github.com/5G-MAG/Standards/wiki/XR-(eXtended-Reality):-Relevant-Specifications)
 ### Media Streaming
-* [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
+* [Specifications related to 5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
 ### 5G Broadcast
-* [LTE-based 5G Broadcast (MBMS)](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
+* [Specifications related to LTE-based 5G Broadcast (MBMS)](https://github.com/5G-MAG/Standards/wiki/MBMS-&-LTE-based-5G-Broadcast:-Relevant-Specifications)
 ### Multicast Broadcast Services (MBS)
-* [5G Multicast-Broadcast Services (MBS)](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications)
+* [Specifications related to 5G Multicast-Broadcast Services (MBS)](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications)
   * [MBS Broadcast: RAN](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-RAN-Procedures-for-MBS-Broadcast)
 
 # 3GPP SA4 XCHANGE
