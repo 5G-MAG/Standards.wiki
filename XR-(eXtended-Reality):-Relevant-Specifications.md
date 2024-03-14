@@ -21,7 +21,7 @@ Number | Type | Title | Status | WG
 [26.249](https://www.3gpp.org/dynareport/26249.htm) | TS | Immersive Audio for Split Rendering Scenarios | Draft | S4
 [26.865](https://www.3gpp.org/dynareport/26865.htm) | TR | Immersive Audio for Split Rendering Scenarios; Requirements | Draft | S4
 
-## Split rendering
+# Media capabilities and services
 Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [26.119](https://www.3gpp.org/dynareport/26119.htm) | TS | Media Capabilities for Augmented Reality | Draft | S4
