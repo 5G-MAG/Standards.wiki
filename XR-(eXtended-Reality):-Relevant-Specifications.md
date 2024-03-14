@@ -1,5 +1,5 @@
 # Use Cases, Scenarios, Requirements, Devices
-Number | Type | Title | Status | WG
+Doc Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [23.700-23](https://www.3gpp.org/dynareport/23700-23.htm) | TR | Study on Application enabler for XR Services | Draft | S6
 [23.700-60](https://www.3gpp.org/dynareport/23700-60.htm) | TR | Study on XR (Extended Reality) and media services | Under change control | S2
@@ -10,19 +10,19 @@ Number | Type | Title | Status | WG
 [26.998](https://www.3gpp.org/dynareport/26998.htm) | TR | Support of 5G glass-type Augmented Reality / Mixed Reality (AR/MR) devices | Under change control | S4
 
 ## New Radio enhancements for XR
-Number | Type | Title | Status | WG
+Doc Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [38.835](https://www.3gpp.org/dynareport/38835.htm) | TR | Study on XR enhancements for NR | Under change control | R2
 [38.838](https://www.3gpp.org/dynareport/38838.htm) | TR | Study on XR (Extended Reality) evaluations for NR | Under change control | R1
 
 ## Split rendering
-Number | Type | Title | Status | WG
+Doc Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [26.249](https://www.3gpp.org/dynareport/26249.htm) | TS | Immersive Audio for Split Rendering Scenarios | Draft | S4
 [26.865](https://www.3gpp.org/dynareport/26865.htm) | TR | Immersive Audio for Split Rendering Scenarios; Requirements | Draft | S4
 
 # Media capabilities and services
-Number | Type | Title | Status | WG
+Doc Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [26.119](https://www.3gpp.org/dynareport/26119.htm) | TS | Media Capabilities for Augmented Reality | Draft | S4
 [26.143](https://www.3gpp.org/dynareport/26143.htm) | TS | Messaging Media profiles | Draft | S4
@@ -30,7 +30,7 @@ Number | Type | Title | Status | WG
 
 # Codecs
 ## IVAS (Immersive Voice and Audio Services)
-Number | Type | Title | Status | WG
+Doc Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [26.250](https://www.3gpp.org/dynareport/26250.htm) | TS | Codec for Immersive Voice and Audio Services - General overview | Draft | S4
 [26.251](https://www.3gpp.org/dynareport/26251.htm) | TS | Codec for Immersive Voice and Audio Services - C code (fixed-point) | Draft | S4
@@ -42,7 +42,7 @@ Number | Type | Title | Status | WG
 [26.258](https://www.3gpp.org/dynareport/26258.htm) | TS | Codec for Immersive Voice and Audio Services - C code (floating-point) | Under change control | S4
 
 # Testing methodologies and performance requirements
-Number | Type | Title | Status | WG
+Doc Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [26.259](https://www.3gpp.org/dynareport/26259.htm) | TS | Subjective test methodologies for the evaluation of immersive audio systems | Under change control | S4
 [26.260](https://www.3gpp.org/dynareport/26260.htm) | TS | Objective test methodologies for the evaluation of immersive audio systems | Under change control | S4
