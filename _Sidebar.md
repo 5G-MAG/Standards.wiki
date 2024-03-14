@@ -10,7 +10,7 @@
 * [5G Multicast-Broadcast Services (MBS)](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-Relevant-Specifications)
   * [MBS Broadcast: RAN](https://github.com/5G-MAG/Standards/wiki/5G-Multicast-Broadcast-Services-(5MBS):-RAN-Procedures-for-MBS-Broadcast)
 
-## [3GPP SA4 XCHANGE]
+## 3GPP SA4 XCHANGE
 * [Notes](3GPP-SA4-XCHANGE---Notes)
 * [26/10/2023 - Agenda and Notes](https://github.com/5G-MAG/Standards/wiki/3GPP-SA4-XCHANGE-%E2%80%90-26.10.2023)
 * [27/07/2023 - Agenda and Notes](https://github.com/5G-MAG/Standards/wiki/3GPP-SA4-XCHANGE-%E2%80%90-27.07.2023)
