@@ -9,7 +9,7 @@ Number | Type | Title | Status | WG
 [26.930](https://www.3gpp.org/dynareport/26930.htm) | TR | Study on the enhancement for Immersive Real-Time communication for WebRTC | Draft | S4
 [26.998](https://www.3gpp.org/dynareport/26998.htm) | TR | Support of 5G glass-type Augmented Reality / Mixed Reality (AR/MR) devices | Under change control | S4
 
-## XR for New Radio
+## New Radio enhancements for XR
 Number | Type | Title | Status | WG
 -- | -- | -- | -- | --
 [38.835](https://www.3gpp.org/dynareport/38835.htm) | TR | Study on XR enhancements for NR | Under change control | R2
