@@ -1,5 +1,5 @@
 # Relevant specifications and profiling
-This Wiki contains specifications in the scope of 5G-MAG's Work.
+This Wiki contains specifications relevant to 5G-MAG's Work.
 For more information, check www.5g-mag.com/standards.
 
 ## Contents
