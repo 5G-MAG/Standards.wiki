@@ -3,7 +3,7 @@ This Wiki contains specifications in the scope of 5G-MAG's Work.
 For more information, check www.5g-mag.com/standards.
 
 ## Contents
-### XR
+### XR (eXtended Reality)
 * [XR-Related Specifications](https://github.com/5G-MAG/Standards/wiki/XR-(eXtended-Reality):-Relevant-Specifications)
 ### Media Streaming
 * [5G Downlink Media Streaming (5GMSd)](https://github.com/5G-MAG/Standards/wiki/5G-Downlink-Media-Streaming-Architecture-(5GMSd):-Relevant-Specifications)
