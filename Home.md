@@ -2,6 +2,8 @@
 This Wiki contains specifications relevant to 5G-MAG's Work.
 For more information, check www.5g-mag.com/standards.
 
+If you find anything incorrect or something we've missed, please raise an issue to help us improve the documentation: https://github.com/5G-MAG/Standards/issues/new/choose
+
 ## Contents
 ### XR (eXtended Reality)
 * [Specifications related to XR](https://github.com/5G-MAG/Standards/wiki/XR-(eXtended-Reality):-Relevant-Specifications)
